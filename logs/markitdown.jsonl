@@ -1,0 +1,1 @@
+{"timestamp": "2026-06-11T09:40:47.819551+00:00", "experiment": "markitdown", "vector_db": "milvus:v2.6.13", "embed_model": "qwen3-embedding:4b", "method": "markitdown_pipeline", "dim": 2560, "n_files": 6, "n_chunks": 22, "avg_chunk_chars": 519.6, "convert_time_s": 0.0265, "embed_time_s": 2.0641, "indexing_time_s": 2.091, "device_memory_mb": 201.4, "device_memory_delta_mb": 15.9}
